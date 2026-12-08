@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#1c451b">
+<title>Bookings – AA Movers LTD</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800;900&family=Inter:wght@400;500;600;700&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#0a0a0a;--card:#151515;--ink:#ffffff;--mute:#b5b5b5;--green:#a3ff12;--mid:#a3ff12;--lime:#a3ff12;--line:#2a2a2a}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{margin:0;line-height:1.1}
+.top{background:#000;border-bottom:3px solid var(--lime);color:#fff;position:sticky;top:0;z-index:5}
+.top .in{max-width:1100px;margin:0 auto;padding:12px max(4vw,16px);display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.brand{font-weight:800;font-size:18px;color:#fff;text-decoration:none;margin-right:auto;display:flex;align-items:center;gap:10px}
+.brand small{font-weight:500;color:var(--lime);font-size:13px}
+main{max-width:1100px;margin:0 auto;padding:28px max(4vw,16px) 60px}
+.hand{font:800 13px Archivo,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--lime)}h1,h2{font-family:Archivo,Inter,sans-serif;text-transform:uppercase}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 20px;border-radius:999px;font:600 15px Inter,sans-serif;text-decoration:none;border:0;cursor:pointer}
+.btn.dark{background:var(--lime);color:#0a0a0a}.btn.lime{background:var(--lime);color:#173a16}.btn.ghost{background:transparent;color:inherit;border:2px solid var(--line)}
+.top .btn.ghost{border-color:rgba(255,255,255,.35);color:#fff}
+.btn:disabled{opacity:.6;cursor:wait}
+.btn:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--mid);outline-offset:2px}
+input,select,textarea{width:100%;font:16px Inter,sans-serif;color:var(--ink);background:var(--card);border:2px solid var(--line);border-radius:12px;padding:10px 12px;min-height:48px}
+textarea{min-height:90px;resize:vertical}
+label.l{display:block;font-weight:600;font-size:14px;margin-bottom:5px}
+.card{background:var(--card);border:2px solid var(--line);border-radius:20px;padding:22px}
+.row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.err{color:#ff8a80;font-weight:600;font-size:14px;margin:0}
+.note{color:var(--mute);font-size:14px;margin:0}
+.hide{display:none!important}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:20px}
+.stat{background:var(--card);border:2px solid var(--line);border-radius:18px;padding:14px 18px}
+.stat b{display:block;font-size:32px;font-weight:800;line-height:1.1}.stat span{color:var(--mute);font-size:14px}
+.stat.new{background:var(--lime);border-color:var(--lime);color:#0a0a0a}.stat.new span{color:#1f3a00}
+.tools{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px;align-items:center}
+.tab{min-height:44px;padding:0 16px;border-radius:999px;border:2px solid var(--line);background:var(--card);color:var(--ink);font:500 15px Inter,sans-serif;cursor:pointer}
+.tab[aria-pressed=true]{background:var(--lime);border-color:var(--lime);color:#0a0a0a}
+#q{flex:1 1 220px;max-width:340px}
+.list{display:grid;gap:14px;margin-top:18px}
+.bk{background:var(--card);border:2px solid var(--line);border-radius:20px;padding:18px 20px;display:grid;grid-template-columns:110px minmax(0,1fr);gap:18px}
+.when{background:var(--bg);border-radius:14px;padding:10px;text-align:center;align-self:start}
+.when b{display:block;font-size:30px;font-weight:800;line-height:1}.when span{font-size:13px;color:var(--mute);display:block}
+.bk h3{font-size:19px}.meta{color:var(--mute);font-size:15px;margin:4px 0 0}.meta b{color:var(--ink)}
+.pill{display:inline-block;font-size:13px;font-weight:600;padding:2px 10px;border-radius:999px;margin-left:6px;vertical-align:middle}
+.s-New{background:var(--lime);color:#0a0a0a}.s-Quoted{background:#fde68a;color:#5b4300}.s-Confirmed{background:#cfe3ff;color:#123a6b}.s-Completed{background:#14532d;color:#bbf7d0}.s-Cancelled{background:#333;color:var(--mute)}
+.acts{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:10px}
+details{margin-top:10px}summary{cursor:pointer;font-weight:600;color:var(--mid);min-height:32px}
+.edit{display:grid;gap:12px;margin-top:10px}
+.empty{text-align:center;padding:40px 20px;color:var(--mute);background:var(--card);border-radius:20px;border:2px dashed var(--line)}
+.login{max-width:420px;margin:6vh auto 0;display:grid;gap:14px}
+@media(max-width:700px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.bk{grid-template-columns:minmax(0,1fr)}.when{display:flex;gap:10px;align-items:baseline;text-align:left}.when b{font-size:22px}.row{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<header class="top"><div class="in">
+<a class="brand" href="index.html">
+<img src="logo-icon.svg" width="40" height="40" alt="" style="border-radius:10px;box-shadow:0 0 0 2px rgba(255,255,255,.22);display:block"><span>AA Movers bookings<br><small>Owner area</small></span></a>
+<button class="btn ghost hide" type="button" id="pwBtn">Change password</button>
+<button class="btn ghost hide" type="button" id="outBtn">Sign out</button>
+</div></header>
+
+<main>
+<section id="loginView" class="hide">
+<form class="card login" id="loginForm" novalidate>
+<p class="hand" style="margin:0">Welcome back</p>
+<h1 style="font-size:28px">Sign in to manage bookings</h1>
+<div><label class="l" for="em">Email</label><input type="email" id="em" autocomplete="username" required></div>
+<div><label class="l" for="pw">Password</label><input type="password" id="pw" autocomplete="current-password" required></div>
+<p class="err" id="loginErr" role="alert"></p>
+<button class="btn dark" type="submit" id="loginBtn">Sign in</button>
+<a class="note" href="index.html">← Back to the website</a>
+</form>
+</section>
+
+<section id="pwView" class="hide">
+<form class="card login" id="pwForm" novalidate>
+<h2 style="font-size:24px">Change your password</h2>
+<div><label class="l" for="np">New password (at least 10 characters)</label><input type="password" id="np" autocomplete="new-password"></div>
+<div><label class="l" for="np2">Type it again</label><input type="password" id="np2" autocomplete="new-password"></div>
+<p class="err" id="pwErr" role="alert"></p>
+<div class="acts"><button class="btn dark" type="submit">Save password</button><button class="btn ghost" type="button" id="pwCancel">Cancel</button></div>
+</form>
+</section>
+
+<section id="appView" class="hide">
+<div style="display:flex;flex-wrap:wrap;gap:12px;align-items:end;justify-content:space-between">
+<div><p class="hand" style="margin:0">Owner area</p><h1 style="font-size:clamp(28px,4vw,38px)">Bookings</h1></div>
+<div class="acts" style="margin:0"><button class="btn ghost" type="button" id="refresh">Refresh</button><button class="btn ghost" type="button" id="csv">Download CSV</button></div>
+</div>
+<div class="stats">
+<div class="stat new"><b id="nNew">0</b><span>New requests</span></div>
+<div class="stat"><b id="nWeek">0</b><span>Jobs in the next 7 days</span></div>
+<div class="stat"><b id="nConf">0</b><span>Confirmed</span></div>
+<div class="stat"><b id="nDone">0</b><span>Completed</span></div>
+</div>
+<div class="tools"><button class="btn dark" type="button" id="addBtn">Add a booking</button></div>
+
+<form id="addPanel" class="card hide" style="margin-top:16px;display:grid;gap:12px" novalidate>
+<h2 style="font-size:20px">New booking (taken by phone or WhatsApp)</h2>
+<div class="row"><div><label class="l" for="a-name">Customer name</label><input id="a-name"></div><div><label class="l" for="a-phone">Phone</label><input type="tel" id="a-phone"></div></div>
+<div class="row"><div><label class="l" for="a-service">Service</label><select id="a-service"><option>House removal</option><option>Flat move</option><option>Office move</option><option>Man and van</option><option>Single item</option></select></div><div><label class="l" for="a-size">Property size</label><select id="a-size"><option>Just a few items</option><option>Studio</option><option>1 bedroom</option><option selected>2 bedrooms</option><option>3 bedrooms</option><option>4+ bedrooms</option><option>Office / commercial</option></select></div></div>
+<div class="row"><div><label class="l" for="a-from">Moving from (postcode)</label><input id="a-from"></div><div><label class="l" for="a-to">Moving to (postcode)</label><input id="a-to"></div></div>
+<div class="row"><div><label class="l" for="a-date">Date</label><input type="date" id="a-date"></div><div><label class="l" for="a-time">Time of day</label><select id="a-time"><option>Morning</option><option>Afternoon</option><option>Evening</option><option selected>Flexible</option></select></div></div>
+<div class="row"><div><label class="l" for="a-items">Extras</label><input id="a-items" placeholder="e.g. Packing, Storage"></div><div><label class="l" for="a-quote">Quote</label><input id="a-quote" placeholder="e.g. £120"></div></div>
+<div><label class="l" for="a-notes">Notes</label><textarea id="a-notes"></textarea></div>
+<div class="acts"><button class="btn dark" type="submit">Save booking</button><button class="btn ghost" type="button" id="addCancel">Cancel</button><p class="err" id="addErr"></p></div>
+</form>
+
+<div class="tools">
+<div class="acts" id="tabs" role="group" aria-label="Filter by status" style="margin:0">
+<button class="tab" type="button" data-f="Open" aria-pressed="true">Open</button>
+<button class="tab" type="button" data-f="New" aria-pressed="false">New</button>
+<button class="tab" type="button" data-f="Quoted" aria-pressed="false">Quoted</button><button class="tab" type="button" data-f="Confirmed" aria-pressed="false">Confirmed</button>
+<button class="tab" type="button" data-f="Completed" aria-pressed="false">Completed</button>
+<button class="tab" type="button" data-f="Cancelled" aria-pressed="false">Cancelled</button>
+<button class="tab" type="button" data-f="All" aria-pressed="false">All</button>
+</div>
+<input type="search" id="q" placeholder="Search name, phone or postcode" aria-label="Search bookings">
+</div>
+<p class="note" id="sync" style="margin-top:10px"></p>
+<div class="list" id="list"></div>
+</section>
+</main>
+
+<script src="config.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.49.4/dist/umd/supabase.js"></script>
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const C=window.SITE_CONFIG||{};
+const views=['loginView','appView','pwView'];
+const show=id=>{views.forEach(v=>$(v).classList.toggle('hide',v!==id));const inApp=id!=='loginView';$('outBtn').classList.toggle('hide',!inApp);$('pwBtn').classList.toggle('hide',id!=='appView');};
+if(!C.supabaseUrl||!C.supabaseKey){show('loginView');$('loginErr').textContent='The bookings database is not connected yet. See README.md to finish setup.';$('loginBtn').disabled=true;}else if(!window.supabase){show('loginView');$('loginErr').textContent='Could not load the booking system. Check your internet connection and refresh.';$('loginBtn').disabled=true;}
+const sb=window.supabase&&C.supabaseUrl&&C.supabaseKey?window.supabase.createClient(C.supabaseUrl,C.supabaseKey):null;
+let all=[], filter='Open', timer=null;
+const pad=n=>String(n).padStart(2,'0');
+const isoOf=d=>`${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`;
+const parseISO=s=>{if(!/^\d{4}-\d{2}-\d{2}$/.test(s||''))return null;const [y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d);};
+const intl=p=>{const d=String(p||'').replace(/\D/g,'');return d.startsWith('0')?'44'+d.slice(1):d;};
+
+async function load(){
+  $('sync').textContent='Loading…';
+  const {data,error}=await sb.from('bookings').select('*').order('move_date',{ascending:true,nullsFirst:false}).limit(1000);
+  if(error){$('sync').textContent='Could not load bookings: '+error.message;return;}
+  all=data||[];
+  $('sync').textContent='Updated '+new Date().toLocaleTimeString('en-GB',{hour:'2-digit',minute:'2-digit'});
+  render();
+}
+function counts(){
+  const t=new Date();t.setHours(0,0,0,0);const wk=new Date(t);wk.setDate(wk.getDate()+7);
+  $('nNew').textContent=all.filter(b=>b.status==='New').length;
+  $('nConf').textContent=all.filter(b=>b.status==='Confirmed').length;
+  $('nDone').textContent=all.filter(b=>b.status==='Completed').length;
+  $('nWeek').textContent=all.filter(b=>{const d=parseISO(b.move_date);return d&&d>=t&&d<wk&&(b.status==='New'||b.status==='Quoted'||b.status==='Confirmed');}).length;
+}
+function render(){
+  counts();
+  const open=new Set([...document.querySelectorAll('.bk details[open]')].map(d=>d.closest('.bk').dataset.id));
+  const q=$('q').value.trim().toLowerCase();
+  let rows=all.filter(b=>filter==='All'||(filter==='Open'?(b.status==='New'||b.status==='Quoted'||b.status==='Confirmed'):b.status===filter));
+  if(q)rows=rows.filter(b=>[b.name,b.phone,b.email,b.from_postcode,b.to_postcode,b.extras,b.notes].join(' ').toLowerCase().includes(q));
+  const desc=filter==='Completed'||filter==='Cancelled';
+  rows.sort((a,b)=>{const x=a.move_date||'9999',y=b.move_date||'9999';return desc?y.localeCompare(x):x.localeCompare(y);});
+  if(!rows.length){$('list').innerHTML=`<div class="empty">${all.length?'No bookings match this view.':'No bookings yet. Requests from the website will appear here.'}</div>`;return;}
+  const st=['New','Quoted','Confirmed','Completed','Cancelled'];
+  $('list').innerHTML=rows.map(b=>{
+    const d=parseISO(b.move_date);
+    const when=d?`<b>${d.getDate()}</b><span>${d.toLocaleDateString('en-GB',{month:'short'})} · ${d.toLocaleDateString('en-GB',{weekday:'short'})}</span><span>${esc(b.time_slot||'')}</span>`:'<b>?</b><span>No date</span>';
+    const tel=String(b.phone||'').replace(/[^\d+]/g,'');
+    const created=new Date(b.created_at).toLocaleString('en-GB',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'});
+    return `<article class="bk" data-id="${esc(b.id)}">
+<div class="when">${when}</div>
+<div>
+<h3>${esc(b.name)}<span class="pill s-${esc(b.status)}">${esc(b.status)}</span></h3>
+<p class="meta">${esc(b.service)} · ${esc(b.property_size||'')}</p>
+<p class="meta">From: <b>${esc(b.from_postcode)}</b>${b.from_access?` (${esc(b.from_access)})`:''} → To: <b>${esc(b.to_postcode||'—')}</b>${b.to_access?` (${esc(b.to_access)})`:''}</p>
+${b.extras?`<p class="meta">Extras: ${esc(b.extras)}</p>`:''}
+${b.notes?`<p class="meta">Customer notes: ${esc(b.notes)}</p>`:''}
+${b.email?`<p class="meta">Email: ${esc(b.email)}</p>`:''}
+${b.quote?`<p class="meta">Quote: <b>${esc(b.quote)}</b></p>`:''}
+<p class="meta" style="font-size:13px">${esc(b.source)} · received ${esc(created)}</p>
+${b.owner_notes?`<p class="meta">Your notes: ${esc(b.owner_notes)}</p>`:''}
+<div class="acts">
+<a class="btn dark" href="tel:${esc(tel)}">Call ${esc(b.phone)}</a>
+<a class="btn lime" href="https://wa.me/${esc(intl(b.phone))}" target="_blank" rel="noopener">WhatsApp</a>
+</div>
+<details><summary>Update booking</summary>
+<div class="edit">
+<div class="row"><div><label class="l">Status</label><select data-k="status">${st.map(x=>`<option${x===b.status?' selected':''}>${x}</option>`).join('')}</select></div>
+<div><label class="l">Quote</label><input data-k="quote" value="${esc(b.quote||'')}" placeholder="e.g. £120"></div></div>
+<div class="row"><div><label class="l">Date</label><input type="date" data-k="move_date" value="${esc(b.move_date||'')}"></div>
+<div><label class="l">Time of day</label><select data-k="time_slot">${['Morning','Afternoon','Evening','Flexible'].map(x=>`<option${x===b.time_slot?' selected':''}>${x}</option>`).join('')}</select></div></div>
+<div><label class="l">Your notes (only you see these)</label><textarea data-k="owner_notes" placeholder="e.g. 2 men, Luton van, paid deposit">${esc(b.owner_notes||'')}</textarea></div>
+<div class="acts"><button class="btn dark" type="button" data-act="save">Save changes</button><button class="btn ghost" type="button" data-act="del">Delete</button><span class="note" data-msg></span></div>
+</div></details>
+</div></article>`;}).join('');
+  document.querySelectorAll('.bk').forEach(c=>{if(open.has(c.dataset.id))c.querySelector('details').open=true;});
+}
+
+async function enter(){
+  show('appView');await load();
+  clearInterval(timer);timer=setInterval(()=>{if(!document.querySelector('.bk details[open]'))load();},60000);
+}
+if(sb){
+  sb.auth.getSession().then(({data})=>{data.session?enter():show('loginView');});
+}
+$('loginForm').addEventListener('submit',async e=>{
+  e.preventDefault();
+  const email=$('em').value.trim(), password=$('pw').value;
+  if(!email||!password){$('loginErr').textContent='Enter your email and password.';return;}
+  $('loginBtn').disabled=true;$('loginErr').textContent='';
+  const {error}=await sb.auth.signInWithPassword({email,password});
+  $('loginBtn').disabled=false;
+  if(error){$('loginErr').textContent='That email or password is not right.';return;}
+  $('pw').value='';enter();
+});
+$('outBtn').addEventListener('click',async()=>{clearInterval(timer);await sb.auth.signOut();all=[];$('list').innerHTML='';show('loginView');});
+$('pwBtn').addEventListener('click',()=>show('pwView'));
+$('pwCancel').addEventListener('click',()=>show('appView'));
+$('pwForm').addEventListener('submit',async e=>{
+  e.preventDefault();
+  const a=$('np').value,b=$('np2').value;
+  if(a.length<10){$('pwErr').textContent='Use at least 10 characters.';return;}
+  if(a!==b){$('pwErr').textContent='The two passwords do not match.';return;}
+  const {error}=await sb.auth.updateUser({password:a});
+  if(error){$('pwErr').textContent=error.message;return;}
+  $('np').value=$('np2').value='';$('pwErr').textContent='';show('appView');$('sync').textContent='Password changed.';
+});
+$('refresh').addEventListener('click',load);
+window.addEventListener('focus',()=>{if(!$('appView').classList.contains('hide')&&!document.querySelector('.bk details[open]'))load();});
+$('tabs').addEventListener('click',e=>{const b=e.target.closest('[data-f]');if(!b)return;filter=b.dataset.f;document.querySelectorAll('#tabs .tab').forEach(x=>x.setAttribute('aria-pressed',x===b));render();});
+$('q').addEventListener('input',render);
+$('addBtn').addEventListener('click',()=>{$('addPanel').classList.remove('hide');$('a-name').focus();});
+$('addCancel').addEventListener('click',()=>$('addPanel').classList.add('hide'));
+$('addPanel').addEventListener('submit',async e=>{
+  e.preventDefault();
+  const v=id=>$(id).value.trim();
+  if(!v('a-name')||!v('a-phone')||!v('a-from')){$('addErr').textContent='Name, phone and moving-from postcode are needed.';return;}
+  const row={source:'Added by owner',name:v('a-name'),phone:v('a-phone'),service:v('a-service'),property_size:v('a-size'),from_postcode:v('a-from').toUpperCase(),to_postcode:v('a-to').toUpperCase()||null,move_date:v('a-date')||null,time_slot:v('a-time'),extras:v('a-items')||null,quote:v('a-quote')||null,notes:v('a-notes')||null,status:v('a-quote')?'Quoted':'New'};
+  const {error}=await sb.from('bookings').insert(row);
+  if(error){$('addErr').textContent='Could not save: '+error.message;return;}
+  $('addErr').textContent='';$('addPanel').reset();$('addPanel').classList.add('hide');load();
+});
+$('list').addEventListener('click',async e=>{
+  const btn=e.target.closest('[data-act]');if(!btn)return;
+  const card=btn.closest('.bk'), id=card.dataset.id, msg=card.querySelector('[data-msg]');
+  if(btn.dataset.act==='save'){
+    const up={};card.querySelectorAll('[data-k]').forEach(i=>up[i.dataset.k]=i.value.trim()||null);
+    if(!up.status)up.status='New';
+    btn.disabled=true;msg.textContent='Saving…';
+    const {error}=await sb.from('bookings').update(up).eq('id',id);
+    btn.disabled=false;
+    if(error){msg.textContent='Could not save: '+error.message;return;}
+    const b=all.find(x=>x.id===id);Object.assign(b,up);card.querySelector('details').open=false;render();
+  }else{
+    if(btn.dataset.armed!=='1'){btn.dataset.armed='1';btn.textContent='Tap again to delete';setTimeout(()=>{btn.dataset.armed='';btn.textContent='Delete';},4000);return;}
+    const {error}=await sb.from('bookings').delete().eq('id',id);
+    if(error){msg.textContent='Could not delete: '+error.message;return;}
+    all=all.filter(x=>x.id!==id);render();
+  }
+});
+$('csv').addEventListener('click',()=>{
+  const cols=['move_date','time_slot','status','name','phone','email','service','property_size','from_postcode','from_access','to_postcode','to_access','extras','quote','notes','owner_notes','source','created_at'];
+  const cell=v=>{let s=String(v??'');if(/^[=+\-@]/.test(s))s="'"+s;return '"'+s.replace(/"/g,'""')+'"';};
+  const csv=[cols.join(','),...all.map(b=>cols.map(c=>cell(b[c])).join(','))].join('\r\n');
+  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv'}));a.download='aa-movers-bookings-'+isoOf(new Date())+'.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);
+});
+}
+</script>
+</body>
+</html>
